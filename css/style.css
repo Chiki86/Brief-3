@@ -18,21 +18,95 @@
    ========================================================= */
 
 /* ===== VARIABLES : charte graphique ===== */
-
+:root {
+  --arrière-p: #0C4424;
+}
 
 /* ===== BASE ===== */
 
 
 /* ===== EN-TÊTE ET MENU ===== */
 
+  .entete {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    align-items: center;
+    position: absolute;
+    top: 16px;
+    left: 16px;
+    right: 16px;
+    background-color: rgb(217, 217, 217,0.3);
+    border-radius: 38px;
+  }
 
-/* ===== CONTENU ===== */
+  .logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    text-decoration: none;
+  }
+
+  .logo img {
+    border-radius: 30px;
+  }
+  nav{
+    position: static;
+  }
+.burger{
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  border-radius: 0.4rem;
+  background: #D9D9D9;
+  cursor: pointer;
+}
+.menu {
+  display: none;
+  width: 100%;
+}
+
+.menu.ouvert {
+  display: block;
+}
+
+.menu ul {
+  margin: 0;
+  padding: 0 0 0.75rem;
+  list-style: none;
+}
+
+.menu a {
+  display: block;
+  padding: 0.6rem 0.75rem;
+  border-left: 4px solid transparent;
+  color: #fff;
+  text-decoration: none;
+}
+
+.menu a:hover {
+  background-color: #D9D9D9;
+}
+
+  /* ===== CONTENU ===== */
+ .intro{
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  align-items: start;
+  background: url(../images/drone.jpg);
+  min-height: 100vh;
+  min-height: 100svh;
+ }
+ .intro h1{
+  margin: 0 0 12px;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  color: #F5F5F5;
+ }
+
+  /* ===== FORMULAIRES ===== */
 
 
-/* ===== FORMULAIRES ===== */
+  /* ===== PIED DE PAGE ===== */
 
-
-/* ===== PIED DE PAGE ===== */
 
 
 /* ===== RESPONSIVE ===== */

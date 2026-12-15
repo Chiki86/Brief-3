@@ -1,19 +1,26 @@
 <!DOCTYPE html>
 <html lang="fr">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <!-- TODO : adaptez cette description (150 caractères environ) à votre contenu -->
-  <meta name="description" content="CartoDrone : cartographie par drone d'une parcelle, fosse pédologique, analyses du sol et outil de recommandation de cultures.">
+  <meta name="description"
+    content="CartoDrone : cartographie par drone d'une parcelle, fosse pédologique, analyses du sol et outil de recommandation de cultures.">
   <title>Accueil — CartoDrone</title>
   <link rel="stylesheet" href="css/style.css">
   <script src="js/script.js" defer></script>
 </head>
-<body>
-  <header>
-    <a href="index.html">CartoDrone</a>
+
+<body class="page-acceuil">
+  <header class="entete">
+    <a href="index.html" class="logo">
+      <img src="images/logo.png" alt="logo" width="40" height="40">
+      <span>CartoDrone</span>
+    </a>
     <nav aria-label="Menu principal">
-      <ul>
+      <button class="burger" type="button" aria-expanded="false" aria-controls="menu-principal">Menu</button>
+      <ul class="menu">
         <li><a href="index.html" aria-current="page">Accueil</a></li>
         <li><a href="pages/cartographie.html">Cartographie</a></li>
         <li><a href="pages/fosse.html">Fosse pédologique</a></li>
@@ -26,7 +33,13 @@
   </header>
 
   <main>
-    <h1>CartoDrone</h1>
+    <section class="intro">
+      <h1>Apprenez à lire le monde, une carte à la fois.</h1>
+      <p>Votre guide interactif pour décrypter les territoires et créer vos propres cartes.</p>
+      <a href="pages/cartographie.html" class="parti"> C'est parti 
+        <span>→</span>
+      </a>
+    </section>
 
     <!-- TODO :
       Présentez le projet et son intérêt : à quoi sert ce site, pour qui
@@ -34,10 +47,20 @@
       Donnez un accès direct aux trois catégories (cartographie, fosse,
       analyses du sol) et à l'outil de recommandation.
     -->
+      <section>
+          <h2>À quoi sert ce site ?</h2>
+          <p>
+            CartoDrone accompagne les futurs élèves du cours de pédologie et les 
+            agriculteurs : on y apprend à cartographier une parcelle avec un drone, 
+            à lire une fosse pédologique, à comprendre les analyses du sol et à 
+            choisir les cultures qui lui conviennent.
+          </p>
+      </section>
   </main>
 
   <footer>
     <p>CartoDrone · Brief 3 · Décembre 2026 · <!-- TODO : votre prénom et votre nom --></p>
   </footer>
 </body>
+
 </html>
