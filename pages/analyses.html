@@ -1,33 +1,180 @@
 <!DOCTYPE html>
 <html lang="fr">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <!-- TODO : adaptez cette description (150 caractères environ) à votre contenu -->
-  <meta name="description" content="Résultats et interprétation des analyses physico-chimiques du sol de la parcelle : pH, azote, phosphore, potassium, matière organique.">
+  <meta name="description"
+    content="Résultats et interprétation des analyses physico-chimiques du sol de la parcelle : pH, azote, phosphore, potassium, matière organique.">
   <title>Analyses du sol — CartoDrone</title>
   <link rel="stylesheet" href="../css/style.css">
   <script src="../js/script.js" defer></script>
 </head>
+
 <body>
-  <header>
-    <a href="../index.html">CartoDrone</a>
-    <nav aria-label="Menu principal">
-      <ul>
-        <li><a href="../index.html">Accueil</a></li>
-        <li><a href="cartographie.html">Cartographie</a></li>
-        <li><a href="fosse.html">Fosse pédologique</a></li>
-        <li><a href="analyses.html" aria-current="page">Analyses du sol</a></li>
-        <li><a href="recommandation.html">Recommandation</a></li>
-        <li><a href="a-propos.html">À propos</a></li>
-        <li><a href="contact.html">Contact</a></li>
-      </ul>
-    </nav>
-  </header>
-
-  <main>
-    <h1>Analyses du sol</h1>
-
+  <div class="bon2">
+    <header class="entete">
+      <a href="index.html" class="logo">
+        <img src="../images/logo.png" alt="logo" width="40" height="40">
+        <span>CartoDrone</span>
+      </a>
+      <nav aria-label="Menu principal">
+        <ul class="menu">
+          <li><a href="../index.html">Accueil</a></li>
+          <li><a href="cartographie.html">Cartographie</a></li>
+          <li><a href="fosse.html">Fosse pédologique</a></li>
+          <li><a href="analyses.html" aria-current="page">Analyses du sol</a></li>
+          <li><a href="recommandation.html">Recommandation</a></li>
+          <li><a href="a-propos.html">À propos</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+    <h1>ANALYSE DE SOL</h1>
+  </div>
+  <main class="corps">
+    <section class="haut-analyse">
+      
+      <div class="contenu">
+        <section>
+          <h2>À quoi servent les analyses de laboratoire&nbsp;?</h2>
+          <ul>
+            <li>Valider et complémenter les observations faites directement sur le terrain</li>
+            <li>Comprendre la composition biogéochimique d’un sol ainsi que l’arrangement, l’organisation et
+              l’interaction des composants du sol</li>
+            <li>Répondre à une question de recherche ciblée</li>
+          </ul>
+          <h3>Principe et utilité</h3>
+          <p>Une analyse laboratoire va fournir un résultat isolé et réductionniste, sur une propriété ou composante
+            spécifique du sol.</p>
+        </section>
+        <section>
+          <figure class=video>
+            <video src="../videos/analyses.mp4" alt></video>
+          </figure>
+          <figcaption>
+            Vidéo de présentation du type d’analyses de laboratoire qui sont effectuées sur des échantillons de sols.
+            Présenté par Fabienne Dietrich, doctorante 2017, Institut des dynamiques de la surface terrestre, Université
+            de Lausanne
+          </figcaption>
+        </section>
+        <section>
+          <h2>But des différentes analyses laboratoires</h2>
+          <article>
+            <h3>1 – Préparation d'un échantillon de sol</h3>
+            <p>Tout échantillon de sol prélevé sera marqué de manière à pouvoir être facilement identifiable une fois au
+              laboratoire (lieu, sol, horizon/profondeur, date du prélèvement).</p>
+            <details>
+              <summary>En savoir plus</summary>
+              <p>Il sera d’abord séché à l’air dans une étuve à 45°C pendant environ une semaine (selon l’humidité qu’il
+                contient).
+                Puis il sera tamisé à 2mm afin de séparer la fraction grossière de la terre fine.
+                C’est principalement sur la terre fine que les analyses sont faites.
+                Certaines analyses requièrent un échantillon broyé à la taille des limons (farine),
+                d’autres sont faites directement sur la terre fine tamisée à 2mm.
+                En effet, le broyage du sol implique une modification de la surface spécifique des particules le
+                constituant,
+                qui voient leur granulométrie diminuer. Le broyage se fait à l’aide d’un mortier
+                en agate (à cause de sa dureté et composition chimique simple – SiO2 – ne risquant pas de contaminer
+                l’échantillon broyé avec d’autres éléments),
+                soit à la main ou avec un mortier automatique en fonction de la quantité d’échantillon et du volume de
+                terre à broyer.</p>
+            </details>
+          </article>
+          <article>
+            <h3>2-Humidité</h3>
+            <p>L’humidité environnementale (HE) représente la teneur en eau à un instant T d’un échantillon frais.
+              Elle se quantifie par la différence entre la masse de l’échantillon frais et sa masse après séchage à
+              105°C.</p>
+            <details>
+              <summary>En savoir plus</summary>
+              <p>Tout échantillon séché à l’air contiendra toujours une part d’humidité résiduelle (HR),
+                soit piégée principalement dans la fraction argileuse et la matière organique par capillarité,
+                soit dû à l’humidité relative de l’air environnant. Cette HR n’est donc pas fixe et varie selon
+                l’humidité de l’air et
+                la composition de l’échantillon. De manière à être reproductibles et comparables entres elles,
+                les analyses laboratoires doivent donner une mesure caractérisant la phase solide.
+                Il convient donc de mesurer l’HR (séchage à 105°C pendant minimum 48 heures, puis pesée de la différence
+                de poids avant et après le passage au four)
+                d’un échantillon afin de pouvoir ensuite corriger certains résultats en leur soustrayant la proportion
+                pondérale que représente l’HR.
+                De cette manière, différents résultats exprimés peuvent être comparés entre eux de manière plus robuste.
+                De plus, l’HR ne sert pas uniquement à corriger les résultats d’autres analyses mais elle est aussi
+                informative en soi.
+                En effet, elle délivre déjà une bonne indication du contenu en argiles et matière organique d’un
+                échantillon.</p>
+            </details>
+          </article>
+          <article>
+            <h3>3-Perte au feu, matière organique et carbone organique</h3>
+            <p>La perte au feu (PAF) consiste à calciner un échantillon à 450°C et à mesurer la différence de masse
+              avant et après calcination.
+              Cette mesure regroupe la perte de la matière organique, de l’humidité résiduelle ainsi que de l’eau de
+              constitution des minéraux argileux.</p>
+            <details>
+              <summary>En savoir plus</summary>
+              <p>Elle est communément utilisée en science du sol pour déterminer de manière approximative et rapide la
+                quantité de matière organique et de carbone organique présent dans un échantillon.
+                Pour mesurer la matière organique, un facteur de correction sera appliqué sur les résultats de la PAF
+                afin de tenir compte de l’eau de constitution piégée dans les minéraux argileux et relâchée durant la
+                PAF.
+                De même, la communauté scientifique s’accorde sur le fait que le carbone organique représente environ
+                58% de la matière organique. Une mesure de la matière organique permet donc d’estimer la quantité de
+                carbone organique.
+                La perte au feu peut aussi être appliquée à 1050°C.
+                A cette température, tous les carbonates, s’il y en a, sont détruits et une part de leur masse est
+                relâchée sous forme de CO2.</p>
+            </details>
+          </article>
+        </section>
+        <section>
+          <h3>Résultats des analyses</h3>
+          <div class="tableau">
+            <table>
+              <caption>Résultats des analyses physico-chimiques</caption>
+              <thead>
+                <tr>
+                  <th scope="col">Paramètres</th>
+                  <th scope="col">Valeur</th>
+                  <th scope="col">Interpretation</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row">pH</th>
+                  <td>6.2</td>
+                  <td>pH eau</td>
+                </tr>
+                <tr>
+                  <th scope="row">Azote</th>
+                  <td>45</td>
+                  <td>azote disponible, en kg N/ha</td>
+                </tr>
+                <tr>
+                  <th scope="row">Phosphore</th>
+                  <td>28</td>
+                  <td>phosphore assimilable, en kg P2O5/ha</td>
+                </tr>
+                <tr>
+                  <th scope="row">Potassium</th>
+                  <td>120</td>
+                  <td>potassium échangeable, en kg K2O/ha</td>
+                </tr>
+                <tr>
+                  <th scope="row">Matière organique</th>
+                  <td>2.8</td>
+                  <td>matière organique, en % (environ carbone organique × 1,72)</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+        <aside>
+          <a href="https://wp.unil.ch/swissoil/analyses-pedologiques/">Aller plus loin</a>
+        </aside>
+      </div>
+    </section>
     <!-- TODO :
       Présentez les analyses physico-chimiques de vos échantillons (pH, azote,
       phosphore, potassium, matière organique…) : méthode, résultats, interprétation.
@@ -37,7 +184,8 @@
   </main>
 
   <footer>
-    <p>CartoDrone · Brief 3 · Décembre 2026 · <!-- TODO : votre prénom et votre nom --></p>
+    <p>CartoDrone · Brief 3 · Décembre 2026 · by SOUMAHORO Cheick Hamed Tidiane</p>
   </footer>
 </body>
+
 </html>

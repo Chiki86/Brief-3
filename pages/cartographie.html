@@ -1,43 +1,97 @@
 <!DOCTYPE html>
 <html lang="fr">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <!-- TODO : adaptez cette description (150 caractères environ) à votre contenu -->
-  <meta name="description" content="Cartographier une parcelle agricole avec un drone et un GPS : planification de la mission, collecte et traitement des données.">
+  <meta name="description"
+    content="Cartographier une parcelle agricole avec un drone et un GPS : planification de la mission, collecte et traitement des données.">
   <title>Cartographie — CartoDrone</title>
   <link rel="stylesheet" href="../css/style.css">
   <script src="../js/script.js" defer></script>
 </head>
+
 <body>
-  <header>
-    <a href="../index.html">CartoDrone</a>
-    <nav aria-label="Menu principal">
-      <ul>
-        <li><a href="../index.html">Accueil</a></li>
-        <li><a href="cartographie.html" aria-current="page">Cartographie</a></li>
-        <li><a href="fosse.html">Fosse pédologique</a></li>
-        <li><a href="analyses.html">Analyses du sol</a></li>
-        <li><a href="recommandation.html">Recommandation</a></li>
-        <li><a href="a-propos.html">À propos</a></li>
-        <li><a href="contact.html">Contact</a></li>
-      </ul>
-    </nav>
-  </header>
+  <div class="bon">
+    <header class="entete">
 
-  <main>
-    <h1>Cartographie de la parcelle par drone</h1>
+      <a href="index.html" class="logo">
+        <img src="../images/logo.png" alt="logo" width="40" height="40">
+        <span>CartoDrone</span>
+      </a>
+      <nav aria-label="Menu principal">
+        <button class="burger" type="button" aria-expanded="false" aria-controls="menu-principal">Menu</button>
+        <ul class="menu">
+          <li><a href="index.html" aria-current="page">Accueil</a></li>
+          <li><a href="pages/cartographie.html">Cartographie</a></li>
+          <li><a href="pages/fosse.html">Fosse pédologique</a></li>
+          <li><a href="pages/analyses.html">Analyses du sol</a></li>
+          <li><a href="pages/recommandation.html">Recommandation</a></li>
+          <li><a href="pages/a-propos.html">À propos</a></li>
+          <li><a href="pages/contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+    <h1>Qu’est-ce que la cartographie par drone ? Guide complet</h1>
+  </div>
+  <main class="corps">
+    <section class="dev">
+      <p>Tout comprendre sur la cartographie par drone : comment elle fonctionne, quelle précision attendre, quels
+        fichiers vous recevez, à qui elle sert.</p>
+      <img src="../images/cart.jpeg" alt="illustration" >
+      <p>La cartographie par drone consiste à photographier un terrain ou un bâtiment depuis les airs, avec un fort
+        recouvrement entre les images, puis à les assembler par photogrammétrie pour produire une orthophoto, un nuage
+        de points et un modèle 3D mesurables. Avec un drone RTK, la précision est de l’ordre de ±1,5 cm en plan et ±2 cm
+        en altitude.</p>
+      <img src="../images/ca.jpg" alt="Carte">
 
-    <!-- TODO :
+      <!-- TODO :
       Expliquez comment la parcelle a été cartographiée avec un drone et un GPS :
       planification de la mission, collecte, traitement, carte obtenue et surface.
       Ajoutez votre capsule vidéo et au moins un lien vers une ressource web fiable.
       Le détail complet va dans docs/rapport-cartographie.md.
     -->
+    </section>
+    <section class="dev">
+      <h2>Comment ça fonctionne ?</h2>
+      <ol>
+        <li><span style="font-weight: bold;">Plan de vol :</span> le drone suit des lignes de vol automatiques au-dessus du site.</li>
+        <video src="../videos/1215.mp4"></video>
+        <li><span style="font-weight: bold;">Prise de vue :</span> des centaines de photos qui se recouvrent largement.</li>
+        <video src="../videos/2v.mp4"></video>
+        <li><span style="font-weight: bold;">Positionnement RTK :</span> chaque photo est géolocalisée avec une précision centimétrique.</li>
+        <Video src=""></Video>
+        <li><span style="font-weight: bold;">Traitement photogrammétrique :</span> un logiciel reconstitue le terrain en 3D et produit les livrables.</li>
+        <video src=""></video>
+      </ol>
+    </section>
+    <section class ="dev2">
+      <h2>Quels sont les livrables ?</h2>
+      <ol>
+        <li>Orthophoto (.tif)</li>
+        <img src="" alt="">
+        <li>Nuage de points (.laz)</li>
+        <img src="" alt="">
+        <li>Modèle 3D (.obj)</li>
+        <img src="" alt="">
+      </ol>
+    </section>
+    <section class="contact">
+      <a href="index.html" class="logo">
+        <img src="../images/logo.png" alt="logo" width="40" height="40">
+        <span>CartoDrone</span>
+      </a>
+      <p>À propos</p>
+      <p>contact</p>
+      <p style="color: #000000;">C O N T A C T</p>
+      <p>cheicktidianesoumahoro86@gmail.com</p>
+    </section>
   </main>
 
   <footer>
-    <p>CartoDrone · Brief 3 · Décembre 2026 · <!-- TODO : votre prénom et votre nom --></p>
+    <p>CartoDrone · Brief 3 · Décembre 2026 · by SOUMAHORO Cheick Hamed Tidiane</p>
   </footer>
 </body>
+
 </html>

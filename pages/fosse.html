@@ -10,10 +10,14 @@
   <script src="../js/script.js" defer></script>
 </head>
 <body>
-  <header>
-    <a href="../index.html">CartoDrone</a>
+  <div class="bon2">
+  <header class="entete">
+    <a href="index.html" class="logo">
+        <img src="../images/logo.png" alt="logo" width="40" height="40">
+        <span>CartoDrone</span>
+      </a>
     <nav aria-label="Menu principal">
-      <ul>
+      <ul class="menu">
         <li><a href="../index.html">Accueil</a></li>
         <li><a href="cartographie.html">Cartographie</a></li>
         <li><a href="fosse.html" aria-current="page">Fosse pédologique</a></li>
@@ -24,9 +28,30 @@
       </ul>
     </nav>
   </header>
-
-  <main>
-    <h1>La fosse pédologique</h1>
+  <h1>La fosse pédologique</h1>
+  </div>
+  <main class="corps">
+    <section class="dev-analyse">
+      <p>
+        La fosse pédologique consiste en une cavité creusée dans le sol, généralement en forme de tranchée ou de fosse, 
+        permettant l'étude directe et in situ des différentes couches qui composent le sol, 
+        appelées horizons pédologiques. Contrairement à un simple prélèvement ponctuel, 
+        la fosse offre une vue d'ensemble du profil du sol sur une hauteur allant en général de 1 à 2 mètres de profondeur, 
+        et sur une largeur assez conséquente pour que les spécialistes puissent pénétrer et 
+        examiner attentivement la coupe verticale
+      </p>
+      <figure>
+        <img src="../images/mafosse.jpeg" alt="fosse pédologique">
+        <figcaption>Illustration: profil de sol et horizons pédologiques</figcaption>
+      </figure>
+      <aside>
+        <h2 id="ressources">Pour aller plus loin</h2>
+        <ul>
+          <li><a href=""></a></li>
+        </ul>
+      </aside>
+    </section>
+    
 
     <!-- TODO :
       Expliquez comment réaliser une fosse pédologique et décrivez les horizons
@@ -37,7 +62,7 @@
   </main>
 
   <footer>
-    <p>CartoDrone · Brief 3 · Décembre 2026 · <!-- TODO : votre prénom et votre nom --></p>
+    <p>CartoDrone · Brief 3 · Décembre 2026 · by SOUMAHORO Cheick Hamed Tidiane</p>
   </footer>
 </body>
 </html>

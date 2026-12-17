@@ -20,22 +20,34 @@
 /* ===== VARIABLES : charte graphique ===== */
 :root {
   --arrière-p: #0C4424;
+  --titre : #1DFF21;
+  --couleur-texte : #F5F5F5;
+  --couleur-avantpied :#2E68EE;
+  --couleur-logo: #000000;
+  --arrière-menu :#D9D9D9;
 }
 
 /* ===== BASE ===== */
-
-
+*,*::before, *::after{
+  box-sizing: border-box;
+}
+video,img{
+  max-width: 100%;
+  height: auto;
+  display: block;
+ }
+body{
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
 /* ===== EN-TÊTE ET MENU ===== */
 
   .entete {
     display: flex;
     justify-content: space-between;
-    flex-wrap: wrap;
     align-items: center;
-    position: absolute;
-    top: 16px;
-    left: 16px;
-    right: 16px;
     background-color: rgb(217, 217, 217,0.3);
     border-radius: 38px;
   }
@@ -45,6 +57,7 @@
     align-items: center;
     gap: 10px;
     text-decoration: none;
+    color: var(--couleur-logo);
   }
 
   .logo img {
@@ -56,7 +69,7 @@
 .burger{
   font-family: Georgia, 'Times New Roman', Times, serif;
   border-radius: 0.4rem;
-  background: #D9D9D9;
+  background: var(--arrière-menu);
   cursor: pointer;
 }
 .menu {
@@ -83,7 +96,8 @@
 }
 
 .menu a:hover {
-  background-color: #D9D9D9;
+  background-color: var(--arrière-p);
+  border-radius: 20px;
 }
 
   /* ===== CONTENU ===== */
@@ -93,20 +107,148 @@
   justify-content: flex-end;
   align-items: start;
   background: url(../images/drone.jpg);
-  min-height: 100vh;
-  min-height: 100svh;
+  background-repeat: no-repeat;
+  background-size: cover;
  }
  .intro h1{
   margin: 0 0 12px;
   font-family: Georgia, 'Times New Roman', Times, serif;
   color: #F5F5F5;
  }
+ .intro-carto{
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  align-items: start;
+  height: 556px;
+  width: 700px;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  
+ }
+ .bon{
+  background: url(../images/drocar.jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  display: flex;
+  flex-direction: column;
+ }
+ .bon2{
+  background: url(../images/fosse.webp);
+  background-repeat: no-repeat;
+  background-size: cover;
+  display: flex;
+  flex-direction: column;
+ }
+ .bon3{
+  background: url(../images/fosse.webp);
+  background-repeat: no-repeat;
+  background-size: cover;
+  display: flex;
+  flex-direction: column
+ }
+h1{
+  color: var(--titre);
+  text-align: center;
+ }
+ .interet{
+  background: #f3f1e4;
+  display: flex;
+  flex-direction: column;
+  z-index: -5;
+ }
+ .corps{
+  background-color:var(--arrière-p);
+  color: var(--couleur-texte);
+ }
+ .contact{
+  background-color: var(--couleur-avantpied);
+  display: flex;
+  flex-direction: column;
+ }
+ details{
+  text-align: right;
+ }
+ details:hover{
+  transform: scale(1.06);
+ }
+ summary{
+  list-style: none;
+  display: inline-block;
+  background-color: var(--couleur-logo);
+ }
+ table,th,tr,td{
+  border: 1.5px solid black;
+  border-collapse: collapse;
+ }
+ aside{margin :10px;}
+ aside a{
+  text-decoration: none;
+  color:var(--couleur-texte);
+ }
+ aside a:hover{
+  background-color: var(--titre);
+  border-radius: 10px;
+ }
+ 
+ 
 
   /* ===== FORMULAIRES ===== */
 
 
   /* ===== PIED DE PAGE ===== */
-
+footer{
+  background-color: rgb(23, 57, 23);
+  color: #fff;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  display: flex;
+}
 
 
 /* ===== RESPONSIVE ===== */
+@media (min-width: 700px) {
+  .burger {
+    display: none;
+  }
+
+  .menu {
+    display: flex;
+    list-style: none;
+    
+  }
+
+  .menu ul {
+    display: flex;
+    gap: 0.25rem;
+    padding: 0;
+    justify-content: space-between;
+  }
+
+  .menu a {
+    border-left: 0;
+    border-bottom: 4px solid transparent;
+    padding: 1rem 0.75rem 0.75rem;
+  }
+  .intro{
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  align-items: start;
+  background: url(../images/drone.jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  
+ }
+ .intro h1{
+  margin: 0 0 12px;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  color: #F5F5F5;
+ }
+ .intro-carto{
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  align-items: start;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  
+ }
+}
